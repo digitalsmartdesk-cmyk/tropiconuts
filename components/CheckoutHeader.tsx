@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
 
 export default function CheckoutHeader() {
   return (
@@ -7,7 +8,7 @@ export default function CheckoutHeader() {
       <div className="mx-auto flex h-16 max-w-[1100px] items-center justify-between px-[16px] sm:h-18 sm:px-7 md:px-10">
         <Link href="/">
           <Image
-            src="/assets/tropico/logo.png"
+            src={withBasePath("/assets/tropico/logo.png")}
             alt="Tropico Nuts"
             width={1242}
             height={243}

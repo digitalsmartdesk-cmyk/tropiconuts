@@ -1,3 +1,5 @@
+import { withBasePath } from "./base-path";
+
 export type ProductTag = "Bestseller" | "New" | "Spicy" | "Kids" | "Diet" | "Chatpata";
 
 export type ProductRange = "healthy" | "roasted";
@@ -19,7 +21,7 @@ export type Product = {
   image: string;
 };
 
-const img = (slug: string) => `/assets/tropico/${slug}.jpg`;
+const img = (slug: string) => withBasePath(`/assets/tropico/${slug}.jpg`);
 
 // 24 SKUs — Range 1: Healthy Snacking (1-16), Range 2: Roasted Range (17-24).
 // Source: Tropico Nuts Shop.html reference (names, categories, descriptions,

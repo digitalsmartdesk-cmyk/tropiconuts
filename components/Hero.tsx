@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
 
 export default function Hero() {
   return (
@@ -88,7 +89,7 @@ export default function Hero() {
           <div className="absolute inset-0 grid place-items-center">
             <div className="pointer-events-none absolute inset-5 rounded-full bg-[radial-gradient(ellipse_at_center,rgba(61,139,55,.3),transparent_65%)] blur-[28px]" />
             <Image
-              src="/assets/tropico/energy-booster-mix.jpg"
+              src={withBasePath("/assets/tropico/energy-booster-mix.jpg")}
               alt="Tropico Nuts Energy Booster Mix"
               width={614}
               height={768}

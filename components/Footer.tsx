@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { withBasePath } from "@/lib/base-path";
 
 export default function Footer() {
   return (
@@ -8,7 +9,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-7 pb-14 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr_1fr] md:gap-11">
           <div className="sm:col-span-2 md:col-span-1">
             <Image
-              src="/assets/tropico/logo.png"
+              src={withBasePath("/assets/tropico/logo.png")}
               alt="Tropico Nuts"
               width={1242}
               height={243}

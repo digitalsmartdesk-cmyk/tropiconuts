@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
+import { withBasePath } from "@/lib/base-path";
 
 export type NavKey = "home" | "shop" | "about" | "recipes" | "contact";
 
@@ -38,7 +39,7 @@ export default function Header({ active, userName }: { active?: NavKey; userName
         <div className="mx-auto grid h-16 max-w-[1200px] grid-cols-[1fr_auto] items-center gap-6 px-[18px] sm:h-[70px] sm:px-7 md:h-20 md:grid-cols-[1fr_auto_1fr] md:px-10">
           <Link href="/" className="block">
             <Image
-              src="/assets/tropico/logo.png"
+              src={withBasePath("/assets/tropico/logo.png")}
               alt="Tropico Nuts — Premium Cashews & Nuts"
               width={1242}
               height={243}

@@ -2,35 +2,24 @@
 
 import { useState, type FormEvent } from "react";
 
-type Status = "idle" | "loading" | "success" | "error";
+// This site is statically exported for GitHub Pages, which can't run a
+// route handler — so subscribing is simulated client-side. Swap this for a
+// real POST to an ESP (Mailchimp/Klaviyo) once this is deployed somewhere
+// with a server.
+type Status = "idle" | "success" | "error";
 
 export default function Newsletter() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
-  const [message, setMessage] = useState("");
 
-  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
+  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setStatus("loading");
-    try {
-      const res = await fetch("/api/newsletter", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
-      });
-      const data = await res.json();
-      if (!res.ok) {
-        setStatus("error");
-        setMessage(data.error ?? "Something went wrong. Try again.");
-        return;
-      }
-      setStatus("success");
-      setMessage("You're in! Check your inbox for your ₹100 off code.");
-      setEmail("");
-    } catch {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       setStatus("error");
-      setMessage("Something went wrong. Try again.");
+      return;
     }
+    setStatus("success");
+    setEmail("");
   };
 
   return (
@@ -67,14 +56,17 @@ export default function Newsletter() {
             />
             <button
               type="submit"
-              disabled={status === "loading"}
-              className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-[15px] bg-green px-5.5 py-3.5 font-body text-[13px] font-extrabold text-white transition-colors hover:bg-green-deep disabled:opacity-70 max-[600px]:w-full max-[600px]:rounded-xl"
+              className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-[15px] bg-green px-5.5 py-3.5 font-body text-[13px] font-extrabold text-white transition-colors hover:bg-green-deep max-[600px]:w-full max-[600px]:rounded-xl"
             >
-              {status === "loading" ? "Subscribing…" : "Subscribe →"}
+              Subscribe →
             </button>
           </form>
           <div className="mt-3 font-body text-xs font-medium text-cream/50">
-            {message || "Unsubscribe any time. We respect your inbox."}
+            {status === "success"
+              ? "You're in! Check your inbox for your ₹100 off code."
+              : status === "error"
+                ? "Enter a valid email address."
+                : "Unsubscribe any time. We respect your inbox."}
           </div>
         </div>
       </div>

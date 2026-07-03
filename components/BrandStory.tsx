@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withBasePath } from "@/lib/base-path";
 
 export default function BrandStory() {
   return (
@@ -6,7 +7,7 @@ export default function BrandStory() {
       <div className="mx-auto grid max-w-[1200px] grid-cols-1 items-center gap-11 px-[18px] sm:px-7 md:grid-cols-2 md:gap-18 md:px-10">
         <div className="relative aspect-[4/3] overflow-hidden rounded-xl sm:aspect-video md:aspect-[4/5]">
           <Image
-            src="/assets/tropico/masala-nut-mix.jpg"
+            src={withBasePath("/assets/tropico/masala-nut-mix.jpg")}
             alt="Tropico Nuts Masala Nut Mix"
             fill
             sizes="(max-width: 900px) 100vw, 50vw"
