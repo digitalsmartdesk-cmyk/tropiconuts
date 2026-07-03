@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* Tropico Nuts design tokens — single source of truth.
+   Mirrors the :root block from the Claude Design handoff (TROPICO_NUTS_HANDOFF.md). */
+@theme {
+  --color-brown: #3d2010;
+  --color-brown-mid: #5c3d1e;
+  --color-brown-light: #7a5238;
+  --color-tan: #8b7355;
+  --color-tan-deep: #6b5540;
+  --color-green: #3d8b37;
+  --color-green-deep: #2a6126;
+  --color-green-soft: #4fa348;
+  --color-green-tint: #e6f2e4;
+  --color-green-tint-2: #c8e0c4;
+  --color-cream: #faf5ec;
+  --color-cream-warm: #f0e6d2;
+  --color-cream-mid: #e8d8c0;
+  --color-gold: #c8820a;
+  --color-gold-soft: #e0a030;
+  --color-ink: #1e1610;
+  --color-ink-soft: #6b5848;
+  --color-rule: rgba(30, 22, 16, 0.1);
+  --color-rule-strong: rgba(30, 22, 16, 0.18);
+  --color-footer: #120c07;
+
+  /* extra tag colors referenced by the design (not in the primary palette) */
+  --color-spicy: #c0351a;
+  --color-kids: #6b35c0;
+  --color-diet: #0d8a8a;
+
+  --font-heading: var(--font-oswald), sans-serif;
+  --font-body: var(--font-nunito), sans-serif;
+
+  /* Match the design's two breakpoints (≤600 mobile / ≤900 tablet) instead
+     of Tailwind's defaults (640/768) — sm: kicks in above the mobile cutoff,
+     md: kicks in above the tablet cutoff. */
+  --breakpoint-sm: 601px;
+  --breakpoint-md: 901px;
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
