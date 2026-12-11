@@ -1,36 +1,43 @@
 @import "tailwindcss";
 
 /* Tropico Nuts design tokens — single source of truth.
-   Mirrors the :root block from the Claude Design handoff (TROPICO_NUTS_HANDOFF.md). */
+   Mirrors the :root block from the Claude Design handoff (09-tropico-nuts-handoff).
+   Palette: charcoal #2E2217, rust #C1501F, green #2F6B2F, coral #E85A3C,
+   cream #F7F0E2, mango #F2A93B — deliberately distinct from this brand's
+   sibling D2C portals, so preserve these values exactly. */
 @theme {
-  --color-brown: #3d2010;
-  --color-brown-mid: #5c3d1e;
-  --color-brown-light: #7a5238;
-  --color-tan: #8b7355;
-  --color-tan-deep: #6b5540;
-  --color-green: #3d8b37;
-  --color-green-deep: #2a6126;
-  --color-green-soft: #4fa348;
-  --color-green-tint: #e6f2e4;
-  --color-green-tint-2: #c8e0c4;
-  --color-cream: #faf5ec;
-  --color-cream-warm: #f0e6d2;
-  --color-cream-mid: #e8d8c0;
-  --color-gold: #c8820a;
-  --color-gold-soft: #e0a030;
-  --color-ink: #1e1610;
-  --color-ink-soft: #6b5848;
-  --color-rule: rgba(30, 22, 16, 0.1);
-  --color-rule-strong: rgba(30, 22, 16, 0.18);
-  --color-footer: #120c07;
+  --color-brown: #2e2217;
+  --color-brown-mid: #4a3a28;
+  --color-brown-light: #6b5440;
+  --color-tan: #8a7d68;
+  --color-tan-deep: #6b5d48;
+  --color-green: #2f6b2f;
+  --color-green-deep: #234f23;
+  --color-green-soft: #4c8a4c;
+  --color-green-tint: #e8f0e3;
+  --color-green-tint-2: #cfe0cb;
+  --color-cream: #f7f0e2;
+  --color-cream-warm: #fbefd6;
+  --color-cream-mid: #f0e6d0;
+  --color-gold: #f2a93b;
+  --color-gold-soft: #f6c06b;
+  --color-ink: #2e2217;
+  --color-ink-soft: #5c4e3c;
+  --color-rule: rgba(46, 34, 23, 0.1);
+  --color-rule-strong: rgba(46, 34, 23, 0.18);
+  --color-footer: #211a10;
+
+  /* secondary accents from the handoff, used for labels/badges/hover states */
+  --color-rust: #c1501f;
+  --color-coral: #e85a3c;
 
   /* extra tag colors referenced by the design (not in the primary palette) */
   --color-spicy: #c0351a;
   --color-kids: #6b35c0;
   --color-diet: #0d8a8a;
 
-  --font-heading: var(--font-oswald), sans-serif;
-  --font-body: var(--font-nunito), sans-serif;
+  --font-heading: var(--font-unbounded), sans-serif;
+  --font-body: var(--font-rubik), sans-serif;
 
   /* Match the design's two breakpoints (≤600 mobile / ≤900 tablet) instead
      of Tailwind's defaults (640/768) — sm: kicks in above the mobile cutoff,
