@@ -16,11 +16,11 @@ export default function ShopPage() {
         <PageHero
           crumbs={[{ label: "Home", href: "/" }, { label: "Shop" }]}
           title="All Products"
-          subtitle="24 bold flavours — roasted not fried, zero preservatives, 45g resealable packs."
+          subtitle="25 bold flavours — roasted not fried, zero preservatives, resealable packs."
           meta={[
-            { value: "24", label: "Products" },
+            { value: "25", label: "Products" },
             { value: "2", label: "Ranges" },
-            { value: "45g", label: "Per Pack" },
+            { value: "0", label: "Preservatives" },
           ]}
         />
         <ShopContent />

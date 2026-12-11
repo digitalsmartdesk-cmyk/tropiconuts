@@ -31,8 +31,8 @@ export default function ShopContent() {
         <div className="mx-auto flex max-w-[1200px] flex-col items-stretch gap-3 px-[18px] py-3.5 sm:px-7 md:flex-row md:items-center md:justify-between md:gap-5 md:px-10">
           <div className="flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {[
-              { key: "all" as const, label: "All Products (24)" },
-              { key: "healthy" as const, label: "Healthy Snacking (16)" },
+              { key: "all" as const, label: "All Products (25)" },
+              { key: "healthy" as const, label: "Healthy Snacking (17)" },
               { key: "roasted" as const, label: "Roasted Range (8)" },
             ].map((tab) => (
               <button

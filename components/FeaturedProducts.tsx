@@ -24,7 +24,7 @@ export default function FeaturedProducts() {
             href="/shop"
             className="inline-flex items-center gap-2.5 rounded-[20px] border-2 border-green px-7 py-3.5 font-body text-sm font-extrabold text-green transition-all hover:bg-green hover:text-white"
           >
-            View all 24 products →
+            View all 25 products →
           </Link>
         </div>
       </div>

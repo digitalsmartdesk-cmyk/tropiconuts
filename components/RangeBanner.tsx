@@ -7,7 +7,7 @@ const RANGES = [
     eyebrow: "Range 01",
     title: ["Healthy", "Snacking"],
     body: "Trail mixes, nut blends & flavoured nuts — high in protein, rich in fibre, packed with natural energy.",
-    count: "16 products · 45g each",
+    count: "17 products · Roasted fresh",
     gradient: "bg-[linear-gradient(135deg,var(--color-green-deep),var(--color-green))]",
   },
   {
@@ -15,7 +15,7 @@ const RANGES = [
     eyebrow: "Range 02",
     title: ["Roasted", "Range"],
     body: "Bold flavours — peri peri, chatpata, honey cinnamon & more. Roasted to perfection, never fried.",
-    count: "8 products · 45g each",
+    count: "8 products · Roasted fresh",
     gradient: "bg-[linear-gradient(135deg,var(--color-brown),var(--color-brown-mid))]",
   },
 ];

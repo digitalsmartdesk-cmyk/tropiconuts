@@ -34,7 +34,7 @@ export default function LoginPage() {
             </p>
             <div className="mt-12 flex gap-8">
               {[
-                { n: "24", l: "Bold flavours" },
+                { n: "25", l: "Bold flavours" },
                 { n: "4.8★", l: "Avg rating" },
                 { n: "0", l: "Preservatives" },
               ].map((s) => (

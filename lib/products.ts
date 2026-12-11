@@ -23,7 +23,7 @@ export type Product = {
 
 const img = (slug: string) => withBasePath(`/assets/tropico/${slug}.jpg`);
 
-// 24 SKUs — Range 1: Healthy Snacking (1-16), Range 2: Roasted Range (17-24).
+// 25 SKUs — Range 1: Healthy Snacking (1-16, 25), Range 2: Roasted Range (17-24).
 // Source: Tropico Nuts Shop.html reference (names, categories, descriptions,
 // prices and review counts are lifted verbatim from the design handoff).
 export const products: Product[] = [
@@ -162,7 +162,7 @@ export const products: Product[] = [
     category: "Almonds · Lightly Salted",
     range: "healthy",
     rangeLabel: "Healthy Snacking",
-    size: "45g",
+    size: "150g",
     price: 129,
     mrp: 159,
     description:
@@ -178,7 +178,7 @@ export const products: Product[] = [
     category: "Mixed Nuts · Classic",
     range: "healthy",
     rangeLabel: "Healthy Snacking",
-    size: "45g",
+    size: "200g",
     price: 109,
     mrp: 139,
     description:
@@ -226,7 +226,7 @@ export const products: Product[] = [
     category: "Pistachios · Zesty",
     range: "healthy",
     rangeLabel: "Healthy Snacking",
-    size: "45g",
+    size: "100g",
     price: 149,
     mrp: 179,
     tag: "New",
@@ -260,7 +260,7 @@ export const products: Product[] = [
     category: "Cashews · Bold",
     range: "healthy",
     rangeLabel: "Healthy Snacking",
-    size: "45g",
+    size: "150g",
     price: 129,
     mrp: 159,
     description: "100% Premium Cashews roasted with Cracked Black Pepper. Peppery goodness, perfect crunch.",
@@ -275,7 +275,7 @@ export const products: Product[] = [
     category: "Almonds · Sweet",
     range: "healthy",
     rangeLabel: "Healthy Snacking",
-    size: "45g",
+    size: "150g",
     price: 129,
     mrp: 159,
     description:
@@ -291,7 +291,7 @@ export const products: Product[] = [
     category: "Roasted Almonds",
     range: "roasted",
     rangeLabel: "Roasted Range",
-    size: "45g",
+    size: "150g",
     price: 129,
     mrp: 159,
     tag: "Spicy",
@@ -308,7 +308,7 @@ export const products: Product[] = [
     category: "Trail Mix · Indian",
     range: "roasted",
     rangeLabel: "Roasted Range",
-    size: "45g",
+    size: "200g",
     price: 89,
     mrp: 119,
     tag: "Chatpata",
@@ -389,7 +389,7 @@ export const products: Product[] = [
     category: "Trail Mix · Office",
     range: "roasted",
     rangeLabel: "Roasted Range",
-    size: "45g",
+    size: "100g",
     price: 89,
     mrp: 119,
     description:
@@ -414,6 +414,23 @@ export const products: Product[] = [
     rating: 5,
     reviews: 378,
     image: img("protein-power-mix-roasted"),
+  },
+  {
+    id: 25,
+    slug: "tropical-fruit-nut-mix",
+    name: "Tropical Fruit & Nut Mix",
+    category: "Trail Mix · Tropical",
+    range: "healthy",
+    rangeLabel: "Healthy Snacking",
+    size: "200g",
+    price: 149,
+    mrp: 179,
+    tag: "New",
+    description:
+      "Cashews, Almonds, Raisins, Pineapple, Mango & Papaya. A tropical twist on the classic trail mix.",
+    rating: 5,
+    reviews: 234,
+    image: img("tropical-fruit-nut-mix"),
   },
 ];
 

@@ -31,7 +31,7 @@ export default function Hero() {
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
               <path d="m9 12 2 2 4-4" />
             </svg>
-            Roasted Not Fried · No Preservatives · 45g Packs
+            Roasted Not Fried · No Preservatives · Resealable Packs
           </div>
           <h1 className="font-heading text-[40px] font-bold uppercase leading-[.98] tracking-[.02em] text-cream sm:text-[54px] md:text-[78px]">
             Premium
@@ -41,7 +41,7 @@ export default function Hero() {
             &amp; Nuts
           </h1>
           <p className="my-4 max-w-[500px] font-body text-[15px] font-medium leading-[1.65] text-cream/78 sm:my-6 sm:text-[16px] md:my-6 md:text-[17px]">
-            24 bold flavours — from trail mixes packed with nutrition to roasted nuts seasoned to
+            25 bold flavours — from trail mixes packed with nutrition to roasted nuts seasoned to
             perfection. Guilt-free snacking that actually tastes incredible.
           </p>
           <div className="flex flex-wrap items-center gap-3.5 max-[600px]:flex-col max-[600px]:items-stretch">
@@ -49,7 +49,7 @@ export default function Hero() {
               href="/shop"
               className="group inline-flex items-center justify-center gap-2.5 rounded-[20px] bg-green px-7 py-3.5 font-body text-sm font-extrabold text-white shadow-[0_8px_24px_-8px_rgba(61,139,55,.5)] transition-all hover:-translate-y-0.5 hover:bg-green-deep hover:shadow-[0_14px_32px_-8px_rgba(61,139,55,.6)]"
             >
-              Shop All 24 Products
+              Shop All 25 Products
               <span className="transition-transform group-hover:translate-x-1">→</span>
             </Link>
             <a
@@ -61,9 +61,9 @@ export default function Hero() {
           </div>
           <div className="mt-9 flex gap-9 border-t border-cream/15 pt-7 max-[600px]:mt-7 max-[600px]:flex-col max-[600px]:gap-3.5">
             {[
-              { num: "24", label: "Bold flavours" },
+              { num: "25", label: "Bold flavours" },
               { num: "0", label: "Preservatives" },
-              { num: "45g", label: "Perfect pack size" },
+              { num: "100%", label: "Whole nuts" },
             ].map((s) => (
               <div key={s.label} className="max-[600px]:flex max-[600px]:items-center max-[600px]:gap-3.5">
                 <div className="font-heading text-[28px] font-semibold leading-none text-gold-soft md:text-[34px] max-[600px]:min-w-[54px]">

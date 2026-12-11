@@ -279,7 +279,7 @@ export default function OrderTrackingContent() {
                         </div>
                         <div className="min-w-0">
                           <div className="truncate font-heading text-sm font-semibold tracking-[.02em]">{p.name}</div>
-                          <div className="mt-0.5 font-body text-[11px] font-semibold text-ink-soft">45g · Trail Mix</div>
+                          <div className="mt-0.5 font-body text-[11px] font-semibold text-ink-soft">{p.size} · {p.category}</div>
                         </div>
                         <div className="font-heading text-sm font-semibold text-brown">₹{p.price * item.qty}</div>
                       </div>

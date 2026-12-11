@@ -16,7 +16,7 @@ export default function BrandStory() {
           <div className="absolute -bottom-3.5 -right-1.5 z-[2] grid h-[88px] w-[88px] place-items-center rounded-full bg-green p-3.5 text-center shadow-[0_8px_24px_rgba(61,139,55,.4)] sm:-bottom-4.5 sm:-right-2.5 sm:h-[110px] sm:w-[110px] sm:p-4.5 md:-bottom-7 md:-right-7 md:h-[148px] md:w-[148px] md:p-7">
             <div>
               <div className="font-heading text-2xl font-bold leading-none text-white sm:text-[30px] md:text-[38px]">
-                24
+                25
               </div>
               <div className="mt-1 font-body text-[9px] font-extrabold uppercase tracking-[.2em] text-white/85">
                 Bold flavours
@@ -43,8 +43,8 @@ export default function BrandStory() {
           <p className="mb-4 text-sm font-medium leading-[1.75] text-ink-soft sm:text-[15px]">
             Every pack is roasted, never fried. Every flavour is crafted to be bold enough that you
             keep coming back, and clean enough that you feel good about it. No artificial colours,
-            no preservatives, no compromise. Just 45 grams of something genuinely worth snacking
-            on.
+            no preservatives, no compromise. Just a resealable pack of something genuinely worth
+            snacking on.
           </p>
           <a
             href="#"

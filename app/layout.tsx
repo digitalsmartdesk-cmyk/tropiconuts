@@ -18,7 +18,7 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   title: "Tropico Nuts — Premium Cashews & Nuts",
   description:
-    "24 bold flavours — trail mixes packed with nutrition and roasted nuts seasoned to perfection. Roasted not fried, zero preservatives, resealable 45g packs.",
+    "25 bold flavours — trail mixes packed with nutrition and roasted nuts seasoned to perfection. Roasted not fried, zero preservatives, resealable packs.",
 };
 
 export default function RootLayout({

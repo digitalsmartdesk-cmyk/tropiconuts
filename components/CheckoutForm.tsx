@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { useCart } from "@/lib/cart-context";
+import { getProductBySlug } from "@/lib/products";
 
 type Delivery = "standard" | "express";
 type Payment = "upi" | "card" | "cod" | "netbanking";
@@ -151,21 +152,24 @@ export default function CheckoutForm() {
             </span>
           </div>
           <div className="px-5.5">
-            {items.map((item) => (
-              <div key={item.slug} className="grid grid-cols-[52px_1fr_auto] items-center gap-3 border-b border-dashed border-rule py-3.5 last:border-b-0">
-                <div className="relative h-[52px] w-[52px] overflow-hidden rounded-lg bg-cream-warm">
-                  <Image src={item.image} alt="" fill sizes="52px" className="object-cover" />
-                  <span className="absolute -right-1 -top-1 grid h-[18px] w-[18px] place-items-center rounded-full bg-brown font-body text-[10px] font-extrabold text-cream">
-                    {item.qty}
-                  </span>
+            {items.map((item) => {
+              const p = getProductBySlug(item.slug);
+              return (
+                <div key={item.slug} className="grid grid-cols-[52px_1fr_auto] items-center gap-3 border-b border-dashed border-rule py-3.5 last:border-b-0">
+                  <div className="relative h-[52px] w-[52px] overflow-hidden rounded-lg bg-cream-warm">
+                    <Image src={item.image} alt="" fill sizes="52px" className="object-cover" />
+                    <span className="absolute -right-1 -top-1 grid h-[18px] w-[18px] place-items-center rounded-full bg-brown font-body text-[10px] font-extrabold text-cream">
+                      {item.qty}
+                    </span>
+                  </div>
+                  <div className="min-w-0">
+                    <div className="truncate font-heading text-sm font-semibold tracking-[.02em]">{item.name}</div>
+                    <div className="mt-0.5 font-body text-[11px] font-semibold text-ink-soft">{p ? `${p.size} · ${p.category}` : "Trail Mix"}</div>
+                  </div>
+                  <div className="font-heading text-[15px] font-semibold text-brown">₹{item.price * item.qty}</div>
                 </div>
-                <div className="min-w-0">
-                  <div className="truncate font-heading text-sm font-semibold tracking-[.02em]">{item.name}</div>
-                  <div className="mt-0.5 font-body text-[11px] font-semibold text-ink-soft">45g · Trail Mix</div>
-                </div>
-                <div className="font-heading text-[15px] font-semibold text-brown">₹{item.price * item.qty}</div>
-              </div>
-            ))}
+              );
+            })}
           </div>
           <div className="px-5.5 pb-2 pt-3">
             <div className="flex gap-2">
